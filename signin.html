@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — WeFun. WeTrip</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="signin">
+  <div class="bg-scene inquiry-scene">
+    <header class="inquiry-header">
+      <span class="gradient-pill-btn gradient-pill-btn--static">SIGN IN</span>
+      <span class="brand-logo">WeFun. WeTrip</span>
+    </header>
+
+    <main class="inquiry-main">
+      <div class="glass-panel glass-panel--signin">
+        <div class="signin-heading-wrap">
+          <div class="signin-avatar-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M5 20a7 7 0 0 1 14 0" />
+            </svg>
+          </div>
+          <h1 class="signin-title" id="signInHeading">Welcome Educator!</h1>
+          <p class="signin-subtitle" id="signInSubtitle">Sign in to view your dashboard and book your field trip.</p>
+        </div>
+
+        <div class="signin-mode-tabs" role="tablist" aria-label="Account Mode">
+          <button type="button" class="signin-tab is-active" id="tabSignIn" role="tab" aria-selected="true">Sign In</button>
+          <button type="button" class="signin-tab" id="tabRegister" role="tab" aria-selected="false">Create Account</button>
+        </div>
+
+        <form id="signInForm" class="reg-fields" novalidate>
+          <div class="pill-field" id="signInNameWrap">
+            <label for="signInName">Name:</label>
+            <input type="text" id="signInName" autocomplete="name" placeholder="Educator or School Representative" />
+          </div>
+
+          <div class="pill-field">
+            <label for="signInEmail">Email:</label>
+            <input type="email" id="signInEmail" autocomplete="email" placeholder="educator@school.edu.ph" required />
+          </div>
+
+          <div class="pill-field">
+            <label for="signInPassword">Password:</label>
+            <input type="password" id="signInPassword" autocomplete="current-password" placeholder="Enter your password" required />
+            <button type="button" class="toggle-password-btn" id="togglePasswordBtn" aria-label="Show password">Show</button>
+          </div>
+
+          <div class="signin-cta-wrap">
+            <button type="submit" class="gradient-pill-btn" id="signInSubmitBtn">
+              <span>Sign In</span>
+              <span class="circle-arrow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="12" cy="12" r="9.5" />
+                  <path d="M10.5 8.5 14 12l-3.5 3.5M8 12h6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </form>
+
+        <div id="alreadySignedInBox" class="already-signed-box" style="display: none;">
+          <p id="alreadySignedInText"></p>
+          <div class="already-signed-actions">
+            <a href="dashboard.html" class="gradient-pill-btn gradient-pill-btn--nav">Go to Dashboard</a>
+            <button type="button" class="nav-pill" id="signOutBtn">Sign Out / Switch</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-feedback" id="signInFeedback" role="alert" aria-live="polite"></div>
+    </main>
+
+    <footer class="inquiry-footer-nav">
+      <a href="index.html" class="gradient-pill-btn gradient-pill-btn--nav">
+        <span class="circle-arrow-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M13.5 8.5 10 12l3.5 3.5M10 12h6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span>Back</span>
+      </a>
+      <span></span>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeFun. WeTrip — Educational Field Trip Booking System</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <!-- Hero Section -->
+  <header class="bg-scene hero" id="top">
+    <nav class="top-nav" aria-label="Primary Navigation">
+      <span class="brand-logo">WeFun. WeTrip</span>
+      <div class="nav-pills">
+        <a href="#destinations" class="nav-pill">Discover</a>
+        <a href="#packages" class="nav-pill">Packages</a>
+        <button type="button" class="nav-pill" id="openAccountsBtn">Accounts</button>
+      </div>
+    </nav>
+
+    <div class="hero-center">
+      <h1 class="hero-title" id="heroTypingTitle">Your Partner in Every Educational Adventures</h1>
+      <p class="hero-subtitle">
+        we transform the schools take to organize and carry out field trips! Our innovative
+        booking system is tailored specifically for educators, making it simpler than ever to craft
+        unforgettable and enriching experiences beyond the classroom.
+      </p>
+    </div>
+
+    <div class="hero-cta-wrap">
+      <a href="signin.html" class="gradient-pill-btn">BOOK NOW!</a>
+    </div>
+  </header>
+
+  <!-- Destinations Section -->
+  <section class="destinations-section" id="destinations">
+    <h2 class="section-heading section-heading--white">Destinations</h2>
+    <div class="destinations-grid">
+      <article class="destination-card" data-destination="Campsite (Scout Limbaga Road, KM 5 Pasonanca Road)">
+        <div class="destination-img-wrap">
+          <img src="images/campsite.jpg" alt="Pasonanca Campsite green huts under trees" />
+        </div>
+        <h3 class="destination-title">CAMPSITE</h3>
+        <div class="destination-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11Z" />
+            <circle cx="12" cy="10" r="2.2" />
+          </svg>
+          <span>Scout Limbaga Road, KM 5 Pasonanca Road</span>
+        </div>
+      </article>
+
+      <article class="destination-card" data-destination="Aviary Park (Pasonanca Road)">
+        <div class="destination-img-wrap">
+          <img src="images/aviary pask.jpeg" alt="Aviary Park butterfly entrance archway" />
+        </div>
+        <h3 class="destination-title">AVIARY PARK</h3>
+        <div class="destination-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11Z" />
+            <circle cx="12" cy="10" r="2.2" />
+          </svg>
+          <span>Pasonanca Road</span>
+        </div>
+      </article>
+
+      <article class="destination-card" data-destination="Climaco Freedom Park (Abong-Abong Road)">
+        <div class="destination-img-wrap">
+          <img src="images/climaco freedom park.jpg" alt="Climaco Freedom Park monument cannon" />
+        </div>
+        <h3 class="destination-title destination-title--compact">CLIMACO FREEDOM PARK</h3>
+        <div class="destination-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11Z" />
+            <circle cx="12" cy="10" r="2.2" />
+          </svg>
+          <span>Abong-Abong Road</span>
+        </div>
+      </article>
+
+      <article class="destination-card" data-destination="Museum / Fort Pilar (W32J+FR9, N S Valderosa St)">
+        <div class="destination-img-wrap">
+          <img src="images/museum park.jpg" alt="Fort Pilar Museum stone entrance" />
+        </div>
+        <h3 class="destination-title">MUSEUM</h3>
+        <div class="destination-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11Z" />
+            <circle cx="12" cy="10" r="2.2" />
+          </svg>
+          <span>W32J+FR9, N S Valderosa St</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Packages Section -->
+  <section class="packages-section" id="packages">
+    <h2 class="section-heading section-heading--brown">Packages</h2>
+    <div class="packages-grid">
+      <article class="package-card" data-package="Basic Field Trip Package">
+        <h3 class="package-name">Basic Field Trip<br />Package</h3>
+        <div class="package-price-block">
+          <div class="package-price">&#8369; 50.00</div>
+          <div class="package-per">per student</div>
+          <div class="package-dest-count">(2 destination)</div>
+        </div>
+        <ul class="package-features">
+          <li><span>&#10003;</span><span>Guide tour</span></li>
+          <li><span>&#10003;</span><span>Educational activities</span></li>
+        </ul>
+      </article>
+
+      <article class="package-card" data-package="Standard Field Trip Package">
+        <h3 class="package-name">Standard Field<br />Trip Package</h3>
+        <div class="package-price-block">
+          <div class="package-price">&#8369; 100.00</div>
+          <div class="package-per">per student</div>
+          <div class="package-dest-count">(3 destination)</div>
+        </div>
+        <ul class="package-features">
+          <li><span>&#10003;</span><span>Guide tour</span></li>
+          <li><span>&#10003;</span><span>Educational activities</span></li>
+          <li><span>&#10003;</span><span>Lunch provided</span></li>
+        </ul>
+      </article>
+
+      <article class="package-card" data-package="Premium Field Trip Package">
+        <h3 class="package-name">Premium Field<br />Trip Package</h3>
+        <div class="package-price-block">
+          <div class="package-price">&#8369; 150.00</div>
+          <div class="package-per">per student</div>
+          <div class="package-dest-count">(4-5 destination)</div>
+        </div>
+        <ul class="package-features">
+          <li><span>&#10003;</span><span>Guide tour</span></li>
+          <li><span>&#10003;</span><span>Educational activities</span></li>
+          <li><span>&#10003;</span><span>Lunch provided</span></li>
+          <li><span>&#10003;</span><span>With freebies each destination</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Connect With Us Footer -->
+  <footer class="connect-footer" id="contact">
+    <h2 class="connect-heading">Connect with Us</h2>
+    <div class="connect-items">
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="connect-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+        </svg>
+        <span>@wefun.wetripph</span>
+      </a>
+
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="connect-item">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z" />
+        </svg>
+        <span>wefun.wetripph</span>
+      </a>
+
+      <a href="mailto:wefun.wetrip@gmail.com.ph" class="connect-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 7 9 6 9-6" />
+        </svg>
+        <span>wefun.wetrip@gmail.com.ph</span>
+      </a>
+
+      <a href="tel:09531001769" class="connect-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+          <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+        </svg>
+        <span>0953-1001-769</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Accounts / Saved Bookings Modal -->
+  <div class="modal-backdrop" id="accountsModal" role="dialog" aria-modal="true" aria-labelledby="accountsModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="accountsModalTitle">Account &amp; Bookings</h3>
+        <button type="button" class="modal-close" id="closeAccountsBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="accountsUserBanner" class="accounts-user-banner"></div>
+      <div id="accountsModalBody" class="booking-list"></div>
+      <div class="modal-actions">
+        <button type="button" class="nav-pill" id="clearBookingsBtn">Clear History</button>
+        <a href="dashboard.html" class="nav-pill" id="modalDashboardBtn" style="display: none;">Dashboard</a>
+        <a href="signin.html" class="gradient-pill-btn gradient-pill-btn--nav">Sign In to Book</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Destination / Package Summary Modal -->
+  <div class="modal-backdrop" id="infoSummaryModal" role="dialog" aria-modal="true" aria-labelledby="infoSummaryTitle">
+    <div class="modal-card info-summary-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="infoSummaryTitle">Details</h3>
+        <button type="button" class="modal-close" id="closeInfoSummaryBtn" aria-label="Close summary">&times;</button>
+      </div>
+      <div id="infoSummaryBody" class="info-summary-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="gradient-pill-btn gradient-pill-btn--nav" id="doneInfoSummaryBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

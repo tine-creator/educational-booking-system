@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inquiry Form — WeFun. WeTrip</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="inquiry">
+  <div class="bg-scene inquiry-scene">
+    <header class="inquiry-header">
+      <span class="gradient-pill-btn gradient-pill-btn--static">INQUIRY FORM</span>
+      <span class="brand-logo">WeFun. WeTrip</span>
+    </header>
+
+    <main class="inquiry-main">
+      <!-- Step Indicator -->
+      <div class="stepper-capsule" aria-label="Booking Progress">
+        <div class="stepper-line" aria-hidden="true"></div>
+
+        <div class="stepper-step is-active" data-step-indicator="1">
+          <div class="stepper-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <span class="stepper-label">Registration</span>
+        </div>
+
+        <div class="stepper-step" data-step-indicator="2">
+          <div class="stepper-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <span class="stepper-label">Payment</span>
+        </div>
+
+        <div class="stepper-step" data-step-indicator="3">
+          <div class="stepper-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <span class="stepper-label">Confirmation</span>
+        </div>
+      </div>
+
+      <!-- Step 1: Registration -->
+      <section class="step-section is-visible" id="step1" aria-label="Registration Step">
+        <div class="glass-panel">
+          <div class="reg-fields">
+            <div class="pill-field">
+              <label for="regName">Name:</label>
+              <input type="text" id="regName" autocomplete="name" required />
+            </div>
+
+            <div class="pill-field">
+              <label for="regDate">Date:</label>
+              <input type="text" id="regDate" placeholder="ex. 11-30-2024" required />
+            </div>
+
+            <div class="pill-field">
+              <label for="regTimeSelect">Time:</label>
+              <select id="regTimeSelect" required>
+                <option value="">Select time...</option>
+                <option value="7:00 AM to 3:00 PM">7:00 AM to 3:00 PM</option>
+                <option value="8:00 AM to 4:00 PM">8:00 AM to 4:00 PM</option>
+                <option value="9:00 AM to 5:00 PM">9:00 AM to 5:00 PM</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="pill-field" id="regTimeOtherWrap" style="display: none;">
+              <label for="regTimeOther">Custom Time:</label>
+              <input type="text" id="regTimeOther" placeholder="Type preferred time (ex. 10:00 AM to 6:00 PM)" />
+            </div>
+
+            <div class="pill-field">
+              <label for="regEmail">Email:</label>
+              <input type="email" id="regEmail" autocomplete="email" required />
+            </div>
+
+            <div class="pill-field">
+              <label for="regService">Service Type:</label>
+              <select id="regService" required>
+                <option value="">Select a package...</option>
+                <option value="Basic Field Trip Package">Basic Field Trip Package (₱50.00 / student)</option>
+                <option value="Standard Field Trip Package">Standard Field Trip Package (₱100.00 / student)</option>
+                <option value="Premium Field Trip Package">Premium Field Trip Package (₱150.00 / student)</option>
+              </select>
+            </div>
+
+            <div class="pill-field pill-field--textarea">
+              <label for="regRequest">Request:</label>
+              <textarea id="regRequest" placeholder="Preferred destinations, student count, or special notes..."></textarea>
+            </div>
+          </div>
+          <div class="proceed-box-wrap">
+            <button type="button" class="gradient-pill-btn proceed-box-btn" id="proceedStep1Btn">Proceed</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2: Payment -->
+      <section class="step-section" id="step2" aria-label="Payment Step">
+        <div class="glass-panel glass-panel--payment">
+          <div class="payment-group">
+            <label for="payAccountName" class="payment-label">Account Name:</label>
+            <input type="text" id="payAccountName" class="payment-pill-input" required />
+          </div>
+
+          <div class="payment-group">
+            <span class="payment-label">Payment Method:</span>
+            <div class="payment-methods-row">
+              <label class="custom-radio">
+                <input type="radio" name="paymentMethod" value="Cash" />
+                <span>Cash</span>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="paymentMethod" value="E-wallets" />
+                <span>E-wallets</span>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="paymentMethod" value="Credit card" />
+                <span>Credit card</span>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="paymentMethod" value="Bank Transfer" />
+                <span>Bank Transfer</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="payment-group">
+            <label for="payAccountNumber" class="payment-label">Account Number:</label>
+            <input type="text" id="payAccountNumber" class="payment-pill-input" placeholder="Enter account / reference number" />
+          </div>
+
+          <div class="proceed-box-wrap">
+            <button type="button" class="gradient-pill-btn proceed-box-btn" id="proceedStep2Btn">Proceed</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3: Confirmation -->
+      <section class="step-section" id="step3" aria-label="Confirmation Step">
+        <div class="confirm-stack">
+          <div class="confirm-card">
+            <div class="confirm-card-title">Cancellation:</div>
+            <div class="confirm-boxed-text">
+              Cancellations must be made 48 hours in advance for a full refund.
+            </div>
+            <div class="confirm-radio-row">
+              <label class="custom-radio">
+                <input type="radio" name="cancelPolicy" value="Agree" />
+                <span>Agree</span>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="cancelPolicy" value="Disagree" />
+                <span>Disagree</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="confirm-card">
+            <div class="confirm-card-title">
+              Booking:
+              <button type="button" class="review-summary-link" id="openReviewBtn">Popup view</button>
+            </div>
+            <div class="confirm-boxed-text">
+              Please review your information before clicking the booking.
+            </div>
+            <div class="confirm-summary-grid" id="confirmSummaryGrid"></div>
+          </div>
+
+          <div class="confirm-card">
+            <div class="confirm-card-title">Details:</div>
+            <div class="confirm-boxed-text">Are the details correct?</div>
+            <div class="confirm-radio-row">
+              <label class="custom-radio">
+                <input type="radio" name="detailsCorrect" value="Yes" />
+                <span>Yes</span>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="detailsCorrect" value="No" />
+                <span>No</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="confirm-card">
+            <div class="confirm-card-title">Confirmation:</div>
+            <div class="confirm-boxed-text">
+              Please click the &ldquo;book&rdquo; option, if you are ready to booking with us.
+            </div>
+            <div class="confirm-radio-row">
+              <label class="custom-radio">
+                <input type="radio" name="finalAction" value="Book" id="radioBook" />
+                <span>Book</span>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="finalAction" value="Back" id="radioBackReg" />
+                <span>Back at registration form</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></div>
+    </main>
+
+    <!-- Bottom Back / Next Navigation -->
+    <footer class="inquiry-footer-nav" id="inquiryFooterNav">
+      <button type="button" class="gradient-pill-btn gradient-pill-btn--nav" id="backBtn">
+        <span class="circle-arrow-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M13.5 8.5 10 12l3.5 3.5M10 12h6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span>Back</span>
+      </button>
+
+      <button type="button" class="gradient-pill-btn gradient-pill-btn--nav" id="nextBtn">
+        <span>Next</span>
+        <span class="circle-arrow-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M10.5 8.5 14 12l-3.5 3.5M8 12h6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+      </button>
+    </footer>
+  </div>
+
+  <!-- Review Information Modal -->
+  <div class="modal-backdrop" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="reviewModalTitle">Booking Information Review</h3>
+        <button type="button" class="modal-close" id="closeReviewBtn" aria-label="Close review">&times;</button>
+      </div>
+      <div id="reviewModalBody" class="booking-list"></div>
+      <div class="modal-actions">
+        <button type="button" class="nav-pill" id="editInfoBtn">Edit Details</button>
+        <button type="button" class="gradient-pill-btn gradient-pill-btn--nav" id="confirmCloseReviewBtn">Looks Good</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
